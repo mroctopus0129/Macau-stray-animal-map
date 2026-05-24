@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>加入我們 - Macau Stray Animal Map</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .logo { font-weight: 800; font-size: 1.4rem; color: #ff7f50; text-decoration: none; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #333; font-weight: 500; }
+        
+        .container { padding: 80px 5%; max-width: 800px; margin: 0 auto; text-align: center; }
+        h1 { margin-bottom: 20px; color: #333; }
+        .join-card { background: #fff8f5; padding: 40px; border-radius: 20px; border: 2px dashed #ff7f50; margin-top: 30px; }
+        
+        /* 修改按鈕樣式，確保它具備點擊互動性 */
+        .contact-email { 
+            display: inline-block; margin-top: 20px; padding: 15px 30px; 
+            background: #ff7f50; color: white; border-radius: 25px; 
+            text-decoration: none; font-weight: bold; cursor: pointer; border: none; font-size: 1rem;
+        }
+        .contact-email:hover { background: #e66b3e; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Macau Stray Animal Map</a>
+        <div class="nav-links">
+            <a href="index.html">首頁</a>
+            <a href="map.html">地圖</a>
+            <a href="members.html">成員介紹</a>
+            <a href="join us.html">加入我們</a>
+            <a href="about us.html">關於我們</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>成為守護浪浪的一員</h1>
+        <p>我們正在尋找志同道合的夥伴！無論你是擅長攝影、資料整理，還是充滿愛心的餵食志工，都歡迎與我們聯繫。</p>
+        
+        <div class="join-card">
+            <h3>我們可以一起做什麼？</h3>
+            <p style="margin-top: 15px; color: #666;">協助更新地圖資訊、參與線下救援活動、推廣動保教育。</p>
+            
+            <button class="contact-email" onclick="copyEmail()">點擊複製聯絡郵件</button>
+        </div>
+    </main>
+
+    <script>
+        function copyEmail() {
+            // 請將此處的 email 替換為你的真實電子郵件
+            const email = "macaustrayanimalmap@gmail.com"; 
+            
+            navigator.clipboard.writeText(email).then(() => {
+                alert("已複製聯絡信箱：" + email + "\n歡迎將信件貼上發送給我們！");
+            }).catch(err => {
+                alert("複製失敗，請手動複製：" + email);
+            });
+        }
+    </script>
+</body>
+</html>
